@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Оказание помощи"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnPneumonia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Пневмония"/>
+
+        <Button
+            android:id="@+id/btnFaint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Обморок" />
+
+        <Button
+            android:id="@+id/btnHeart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Инфаркт"/>
+
+        <Button
+            android:id="@+id/btnPoison"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Отравление"/>
+
+        <Button
+            android:id="@+id/btnEmergency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Экстренные номера" />
+        <Button
+            android:id="@+id/btnBurn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ожог"/>
+
+        <Button
+            android:id="@+id/btnFracture"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Перелом"/>
+
+        <Button
+            android:id="@+id/btnBleeding"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Кровотечение"/>
+
+        <Button
+            android:id="@+id/btnStroke"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Инсульт"/>
+
+        <Button
+            android:id="@+id/btnConvulsion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Судороги"/>
+    </LinearLayout>
+
+</ScrollView>

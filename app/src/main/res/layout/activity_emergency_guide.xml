@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚨 Экстренная ситуация"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="185dp"
+            android:layout_marginTop="20dp"
+            android:text="1. Сохраняйте спокойствие.
+
+2. Немедленно вызовите 112.
+
+3. Оцените состояние пострадавшего.
+
+4. Проверьте наличие дыхания и пульса.
+
+5. При необходимости начните первую помощь.
+
+6. Обеспечьте безопасность окружающих.
+
+7. Дождитесь прибытия медицинских работников."
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+</ScrollView>
